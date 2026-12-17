@@ -3,42 +3,47 @@
 </p>
 
 <p align="center">
-    <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange.svg" alt="Status">
+    <img src="https://img.shields.io/badge/status-in%20development-orange.svg" alt="Status">
     <img src="https://img.shields.io/badge/PHP-%3E%3D%208.3-777BB4.svg" alt="PHP Version">
     <img src="https://img.shields.io/badge/Laravel-13.x-FF2D20.svg" alt="Laravel Version">
 </p>
 
-O **Computatus Laravel Audit** é o pacote de auditoria do Computatus SDK para aplicações Laravel. O objetivo é registrar o histórico de alterações dos models Eloquent, permitindo entender quem mudou o quê, quando e de onde, e ajudando a identificar divergências, anomalias ou atividades suspeitas.
+<h3 align="center">
+    <a href="README.md">🇺🇸</a> · <a href="docs/README.pt-BR.md">🇧🇷</a> · <a href="docs/README.es-ES.md">🇪🇸</a>
+</h3>
+<br>
 
-A ideia é que auditar um model seja simples (por exemplo, adicionando um trait) e que consultar o histórico auditado seja igualmente direto, para que os dados possam ser exibidos e analisados de várias formas.
+**Computatus Laravel Audit** is the auditing package of the Computatus SDK for Laravel applications. Its goal is to keep a history of changes made to Eloquent models, making it possible to understand who changed what, when and from where, and helping to spot discrepancies, anomalies or suspicious activity.
 
-Este projeto é baseado no [Laravel Auditing](https://laravel-auditing.com/) ([owen-it/laravel-auditing](https://github.com/owen-it/laravel-auditing)), pacote open source de auditoria para Laravel, e parte dos seus conceitos e da sua forma de uso.
+The idea is that auditing a model should be simple (for example, by adding a trait) and that retrieving the audited history should be just as straightforward, so the data can be displayed and analyzed in different ways.
 
-> ⚠️ **Projeto em fase inicial.** A API, a estrutura e os requisitos descritos abaixo ainda podem mudar.
+This project is based on [Laravel Auditing](https://laravel-auditing.com/) ([owen-it/laravel-auditing](https://github.com/owen-it/laravel-auditing)), an open source auditing package for Laravel, and builds on its concepts and usage.
 
-## Documentação
+> ⚠️ **Early stage project.** The API, structure and requirements described below may still change.
 
-A documentação de instalação, configuração e uso será adicionada conforme o pacote evoluir. Por enquanto, este README é a referência principal do projeto.
+## Documentation
 
-Repositório: [computatus/sdk.laravel.audit.php](https://github.com/computatus/sdk.laravel.audit.php)
+Installation, configuration and usage documentation will be added as the package evolves. For now, this README is the main reference for the project.
 
-## Informações de versão
+Repository: [computatus/sdk.laravel.audit.php](https://github.com/computatus/sdk.laravel.audit.php)
 
-O pacote será desenvolvido para o **Laravel 13** e exige **PHP 8.3 ou superior**, a versão mínima suportada pelo Laravel 13.
+## Version Information
 
-Versão  | Illuminate      | Status                    | Versão do PHP
+The package is being built for **Laravel 13** and requires **PHP 8.3 or higher**, the minimum version supported by Laravel 13.
+
+Version | Illuminate      | Status                    | PHP Version
 :-------|:----------------|:--------------------------|:-------------
-0.x     | 13.x            | Em desenvolvimento :construction: | > = 8.3
+0.x     | 13.x            | In development :construction: | > = 8.3
 
-## Contribuindo
+## Contributing
 
-Contribuições do time são bem-vindas. Abra uma branch a partir da `master`, faça suas alterações e envie um merge/pull request para revisão.
+Contributions from the team are welcome. Create a branch from `master`, make your changes and open a merge/pull request for review.
 
-## Créditos
+## Credits
 
-- Time Computatus
-- Baseado no [Laravel Auditing](https://github.com/owen-it/laravel-auditing), de [owen-it](https://github.com/owen-it) e [seus contribuidores](https://github.com/owen-it/laravel-auditing/graphs/contributors)
+- Computatus Team
+- Based on [Laravel Auditing](https://github.com/owen-it/laravel-auditing), by [owen-it](https://github.com/owen-it) and [its contributors](https://github.com/owen-it/laravel-auditing/graphs/contributors)
 
-## Licença
+## License
 
-O **Computatus Laravel Audit** é software open source licenciado sob a [MIT LICENSE](LICENSE.md), a mesma licença do Laravel Auditing.
+**Computatus Laravel Audit** is open source software licensed under the [MIT LICENSE](LICENSE.md), the same license as Laravel Auditing.
