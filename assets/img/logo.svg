@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <filter id="stamp" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3 2.6" result="mask"/>
+      <feComposite in="SourceGraphic" in2="mask" operator="in"/>
+    </filter>
+    <path id="arcTop" d="M 34,100 A 66,66 0 0 1 166,100"/>
+    <path id="arcBottom" d="M 30,100 A 70,70 0 0 0 170,100"/>
+    <mask id="cutBanner">
+      <rect width="200" height="200" fill="#fff"/>
+      <rect x="0" y="76" width="200" height="48" fill="#000"/>
+    </mask>
+  </defs>
+
+  <g filter="url(#stamp)" font-family="'Arial Rounded MT Bold','Trebuchet MS',Verdana,sans-serif" font-weight="bold">
+    <!-- disco externo -->
+    <circle cx="100" cy="100" r="95" fill="none" stroke="#ff1e45" stroke-width="5"/>
+    <g mask="url(#cutBanner)">
+    <circle cx="100" cy="100" r="88" fill="none" stroke="#ff1e45" stroke-width="2"/>
+    <!-- ícone central (base: icon.svg do laravel.database) -->
+    <circle cx="100" cy="100" r="59" fill="none" stroke="#ff1e45" stroke-width="2" stroke-dasharray="1 5" stroke-linecap="round"/>
+    <g fill="none" stroke="#ff1e45" stroke-width="7" transform="translate(100 100) scale(1.35)">
+      <circle r="17.5" stroke-dasharray="75 35" transform="rotate(240)"/>
+      <circle r="27.5" stroke-dasharray="100 72.8" transform="rotate(90)"/>
+      <circle r="37.5" stroke-dasharray="150 85.6" transform="rotate(40)"/>
+    </g>
+    </g>
+
+    <!-- texto superior -->
+    <text fill="#ff1e45" font-size="13" letter-spacing="3" text-anchor="middle">
+      <textPath xlink:href="#arcTop" href="#arcTop" startOffset="50%">COMPUTATUS</textPath>
+    </text>
+    <!-- texto inferior -->
+    <text fill="#ff1e45" font-size="13" letter-spacing="4" text-anchor="middle" dominant-baseline="hanging">
+      <textPath xlink:href="#arcBottom" href="#arcBottom" startOffset="50%">LARAVEL</textPath>
+    </text>
+
+    <!-- estrelas laterais -->
+    <circle cx="22" cy="100" r="3" fill="#ff1e45"/>
+    <circle cx="178" cy="100" r="3" fill="#ff1e45"/>
+
+    <!-- faixa central -->
+    <rect x="17.5" y="82.5" width="165" height="35" rx="4" fill="none" stroke="#ff1e45" stroke-width="3"/>
+    <text x="100" y="109" fill="#ff1e45" font-size="26" letter-spacing="3" text-anchor="middle">AUDIT</text>
+  </g>
+</svg>
