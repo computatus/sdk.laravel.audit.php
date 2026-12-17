@@ -8,9 +8,10 @@
     <img src="https://img.shields.io/badge/Laravel-13.x-FF2D20.svg" alt="Laravel Version">
 </p>
 
-<h3 align="center">
-    <a href="../README.md">🇺🇸</a> · <a href="README.pt-BR.md">🇧🇷</a> · <a href="README.es-ES.md">🇪🇸</a>
-</h3>
+<p align="center">
+    <a href="../README.md"><img src="https://flagcdn.com/40x30/us.png" width="28" height="21" alt="English"></a>&nbsp;&nbsp;<a href="README.pt-BR.md"><img src="https://flagcdn.com/40x30/br.png" width="28" height="21" alt="Português (Brasil)"></a>&nbsp;&nbsp;<a href="README.es-ES.md"><img src="https://flagcdn.com/40x30/es.png" width="28" height="21" alt="Español"></a>
+</p>
+<br>
 
 **Computatus Laravel Audit** es el paquete de auditoría del Computatus SDK para aplicaciones Laravel. Su objetivo es mantener un historial de los cambios realizados en los modelos Eloquent, permitiendo entender quién cambió qué, cuándo y desde dónde, y ayudando a identificar discrepancias, anomalías o actividades sospechosas.
 
