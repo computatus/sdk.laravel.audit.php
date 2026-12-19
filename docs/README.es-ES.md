@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/img/logo.svg" height="85" alt="Computatus Laravel Audit">
+  <img src="../assets/img/logo.svg" height="140" alt="Computatus Laravel Audit">
 </p>
 
 <p align="center">

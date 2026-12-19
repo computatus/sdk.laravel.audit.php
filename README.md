@@ -1,6 +1,8 @@
+<div></div>
 <p align="center">
-  <img src="assets/img/logo.svg" height="85" alt="Computatus Laravel Audit">
+  <img src="assets/img/logo.svg" height="140" alt="Computatus Laravel Audit">
 </p>
+<div></div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-in%20development-orange.svg" alt="Status">
