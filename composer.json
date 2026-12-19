@@ -1,11 +1,17 @@
 {
   "name": "computatus.sdk/laravel.audit",
   "type": "library",
-  "description": "Computatus SDK Laravel Audit Library",
+  "description": "Computatus SDK - Audit Library",
   "license": "MIT",
+  "keywords": [
+    "computatus",
+    "laravel",
+    "audit",
+    "framework"
+  ],
   "require": {
-    "php": "^8.4",
-    "illuminate/database": "^13.0"
+    "php": "^8.3",
+    "computatus.sdk/laravel.database": "@dev"
   },
   "require-dev": {
     "orchestra/testbench": "^11.0",
@@ -19,12 +25,19 @@
   },
   "autoload-dev": {
     "psr-4": {
-      "Computatus\\Sdk\\Laravel\\Audit\\Tests\\": "tests/"
+      "Computatus\\Sdk\\Laravel\\Audit\\Tests": "tests/"
     }
   },
   "config": {
     "allow-plugins": {
       "pestphp/pest-plugin": true
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Computatus\\Sdk\\Laravel\\Audit\\AuditServiceProvider"
+      ]
     }
   },
   "scripts": {
