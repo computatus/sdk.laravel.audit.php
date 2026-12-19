@@ -2,8 +2,10 @@
   "name": "computatus.sdk/laravel.audit",
   "type": "library",
   "description": "Computatus SDK Laravel Audit Library",
+  "license": "MIT",
   "require": {
-    "php": "^8.4"
+    "php": "^8.4",
+    "illuminate/database": "^13.0"
   },
   "require-dev": {
     "orchestra/testbench": "^11.0",
