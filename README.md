@@ -1,8 +1,6 @@
-<div></div>
 <p align="center">
   <img src="assets/img/logo.svg" height="140" alt="Computatus Laravel Audit">
 </p>
-<div></div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-in%20development-orange.svg" alt="Status">
@@ -12,15 +10,13 @@
 
 <p align="center">
   <a href="README.md">
-    <img src="https://flagcdn.com/40x30/us.png" width="28" height="21" alt="English">
+    <img src="https://flagcdn.com/40x30/us.png" width="28" height="21" hspace="4" alt="English">
   </a>
-  &nbsp;&nbsp;
   <a href="docs/README.pt-BR.md">
-    <img src="https://flagcdn.com/40x30/br.png" width="28" height="21" alt="Português (Brasil)">
+    <img src="https://flagcdn.com/40x30/br.png" width="28" height="21" hspace="4" alt="Português (Brasil)">
   </a>
-  &nbsp;&nbsp;
   <a href="docs/README.es-ES.md">
-    <img src="https://flagcdn.com/40x30/es.png" width="28" height="21" alt="Español">
+    <img src="https://flagcdn.com/40x30/es.png" width="28" height="21" hspace="4" alt="Español">
   </a>
 </p>
 
