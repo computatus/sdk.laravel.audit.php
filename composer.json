@@ -11,7 +11,7 @@
   ],
   "require": {
     "php": "^8.3",
-    "computatus.sdk/laravel.database": "@dev"
+    "computatus.sdk/laravel.database": "dev-master"
   },
   "require-dev": {
     "orchestra/testbench": "^11.0",
@@ -60,5 +60,12 @@
     "pest:run": "Run the tests on SQLite, then on PostgreSQL.",
     "pest:run:sqlite": "Run the tests on SQLite in memory.",
     "pest:run:pgsql": "Start the test PostgreSQL in Docker, run the tests on it and remove it."
-  }
+  },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/computatus/sdk.laravel.database.php.git",
+      "no-api": true
+    }
+  ]
 }
