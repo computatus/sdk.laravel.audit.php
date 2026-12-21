@@ -1,22 +1,39 @@
+# SSH
 /.ssh/
 
+# IDEs and editors
+/.classpah
+/.fleet/
 /.idea/*
-/.nova
-/.vs
-/.vscode
-/.zed
+/.nbproject/
+/.nova/
+/.nvim/
+/.project
+/.sublime-workspace
+/.sublime-project
+/.vim/
+/.vs/
+/.vscode/
+/.zed/
 
+# Keep shared project icon
 !/.idea/icon.svg
 
-/.agents
-/.claude
-/.codex
+# AI coding assistants
+/.agents/
+/.claude/
+/.codex/
+/.cursor/
+
+# Dependencies
+/vendor
+/composer.lock
+
+# PHP
+/.phpunit.cache
+/.phpunit.result.cache
+/.php-cs-fixer.cache
+/.phpstan/
 
 /.github
 /.gitlab
-
-/vendor
-
-/.phpunit.cache
-
-/composer.lock

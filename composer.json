@@ -10,7 +10,7 @@
     "framework"
   ],
   "require": {
-    "php": "^8.3",
+    "php": "^8.4",
     "computatus.sdk/laravel.database": "dev-master"
   },
   "require-dev": {
